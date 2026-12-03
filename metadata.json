@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise CRM & Access Control Platform",
+  "description": "Enterprise-grade CRM with RBAC permissions, notification hub, automated lead workflows, third-party integrations, rich sales analytics, and Cloudways Lightning Stack hosting management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

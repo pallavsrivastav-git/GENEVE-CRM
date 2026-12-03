@@ -1,0 +1,9 @@
+# Caddyfile - Free Reverse Proxy with Automatic Let's Encrypt HTTPS
+crm.yourdomain.com {
+    reverse_proxy 127.0.0.1:3000
+}
+
+# Or local office LAN access on port 80:
+:80 {
+    reverse_proxy 127.0.0.1:3000
+}
